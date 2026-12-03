@@ -199,6 +199,17 @@ NOVAX-AI/
 ├── data/                           # Local persistence directory (gitignored runtime DB and legacy JSON)
 │   ├── novax.db                    # Auto-created SQLite database at runtime
 │   └── memory.json                 # Optional legacy JSON store (auto-migrated if present)
+├── docs/
+│   └── screenshots/                # Web workspace UI screenshots for documentation
+│       ├── 01-login.jpg
+│       ├── 02-signup.jpg
+│       ├── 03-chat-welcome.png
+│       ├── 04-chat-conversation.jpg
+│       ├── 05-conversations.jpg
+│       ├── 06-memory-center.jpg
+│       ├── 07-projects.jpg
+│       ├── 08-tasks.jpg
+│       └── 09-settings.jpg
 ├── src/
 │   ├── ai_model.py                 # Ollama gemma3 client wrapper and offline fallback
 │   ├── assistant.py                # CLI vs. Web runtime mode dispatcher
@@ -565,14 +576,31 @@ erDiagram
 
 ## Screenshots and Visual Assets
 
-The repository currently includes the vector emblem at [`src/assets/logo.svg`](src/assets/logo.svg). UI screenshots of the web workspace are not yet committed to the repository.
+### Authentication & Onboarding
 
-<div align="center">
-  <img src="src/assets/logo.svg" alt="NOVAX-AI Brand Emblem" width="180" />
-  <p><em>NOVAX-AI Vector Emblem (<code>src/assets/logo.svg</code>)</em></p>
-</div>
+| Sign In | Create Account |
+| :---: | :---: |
+| ![Sign In](docs/screenshots/01-login.jpg) | ![Create Account](docs/screenshots/02-signup.jpg) |
 
-Once UI screenshots are captured (for example in a `docs/screenshots/` directory), they can be embedded here covering the Authentication screen, Active Chat with file attachments, Personal Memory Center, Projects Workspace, Task Checklist, and Settings panels.
+### Workspace & Productivity Panels
+
+| Active Chat (Welcome) | Active Chat (Conversation) |
+| :---: | :---: |
+| ![Active Chat Welcome](docs/screenshots/03-chat-welcome.png) | ![Active Chat Conversation](docs/screenshots/04-chat-conversation.jpg) |
+
+| Conversations Manager | Personal Memory Center |
+| :---: | :---: |
+| ![Conversations Manager](docs/screenshots/05-conversations.jpg) | ![Personal Memory Center](docs/screenshots/06-memory-center.jpg) |
+
+| Projects Workspace | Task Checklist |
+| :---: | :---: |
+| ![Projects Workspace](docs/screenshots/07-projects.jpg) | ![Task Checklist](docs/screenshots/08-tasks.jpg) |
+
+### Settings & Visual Identity
+
+| Settings Panel | Vector Brand Emblem |
+| :---: | :---: |
+| ![Settings Panel](docs/screenshots/09-settings.jpg) | <img src="src/assets/logo.svg" alt="NOVAX-AI Brand Emblem" width="180" /> |
 
 ---
 
